@@ -13,7 +13,7 @@ Al iniciar: initState() llama fetchRandomDog() para traer una imagen aleatoria d
 
 Y mostramos la imagen en una Card para luego accionar el botón “Ver otro Perro” que vuelve a llamar a la API.
 
-<img width="250" height="671" alt="image" src="https://github.com/user-attachments/assets/4fa93eaa-048d-4f76-b98c-3bf055ad65c2" />
+<img width="251" height="664" alt="image" src="https://github.com/user-attachments/assets/fca9043c-b4b8-4215-97ff-f7a7cfc7fa19" />
 
 ## API: PokeAPI
 
@@ -26,4 +26,4 @@ Los tipos de respuestas:
 
 Luego mostramos la la informacion con el **nombre** + su **ID**, sus habilidades se muestran como una lista, sus estadisticas como una linea de progreso y sus primero 10 movimientos.
 
-<img width="251" height="664" alt="image" src="https://github.com/user-attachments/assets/fca9043c-b4b8-4215-97ff-f7a7cfc7fa19" />
+<img width="250" height="671" alt="image" src="https://github.com/user-attachments/assets/4fa93eaa-048d-4f76-b98c-3bf055ad65c2" />
